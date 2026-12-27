@@ -49,6 +49,7 @@ Kept by [Danmu](https://danmumandarin.com) (formerly Mandarin The Wild), so our 
 - [Chinese image to text](https://danmumandarin.com/chinese-image-to-text) (ours): paste or drop a screenshot or a photo of a menu, sign or book page and get its Chinese as text, with pinyin over every word. Read on your device; the picture isn’t uploaded.
 - [Hanzi Writer](https://hanziwriter.org/): an open-source library for stroke animations and quizzes.
 - [Arch Chinese](https://www.archchinese.com/): character worksheets you can print.
+- [Zigrove](https://zigrove.com/#/lesson): match five characters to their meanings, then type their pinyin from memory. The first lesson works as a guest; further practice needs a free account.
 
 ## Dictionaries and pop-up readers
 
